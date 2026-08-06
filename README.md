@@ -1,6 +1,6 @@
-# Repository of my Masterthesis 
+# Repository of Identification of epigenetic biomarkers in colorectal cancer with Variational Bayes Methods
 
-This repository contains the methods used for my Masterthesis. If you want to use some methods from this repository or were inspired by it, you can cite the thesis as referenced below
+This repository contains the methods used for my publication Identification of epigenetic biomarkers in colorectal cancer with Variational Bayes Methods. If you want to use some methods from this repository or were inspired by it, you can cite the thesis as referenced below
 
 ## Structure of this repository
 
@@ -58,5 +58,5 @@ The mentioned files correspond to the recommended order of executing this versio
 
 If you use this repository in your research, please cite:
 
-> Abrantes, Gabriel (2026).  
+> Abrantes Diaz, Gabriel, *et al.* (2026).  
 > *Identification of epigenetic biomarkers in colorectal cancer with Variational Bayes Methods*. Master’s thesis, Universität Bielefeld in collaboration with Insituto Superior Técnico, Universiaded de Lisboa.  
